@@ -7,8 +7,8 @@
    ### 🚀 Programı kullanmak için: [style-keeper.netlify.app](https://style-keeper.netlify.app)
 
    </div>
-**Dijital gardırobunu yönet, favorilerini takip et.**
-**Manage your digital wardrobe, keep track of your favorites.**
+**Beğendiğin ürünleri kaybetmeden sakla.**
+**Keep the products you like in one place.**
 
 Built with React · TypeScript · Supabase · Tailwind CSS
 
@@ -20,18 +20,18 @@ Built with React · TypeScript · Supabase · Tailwind CSS
 
 ### 📖 Proje Hakkında
 
-**Style Keeper**, kullanıcıların sahip oldukları kıyafetleri dijital bir gardıropta saklayabildiği, favori ürünlerini işaretleyebildiği ve harcamalarını takip edebildiği bir web uygulamasıdır. Her kullanıcı kendi hesabıyla giriş yapar ve yalnızca kendi ürünlerini görüntüler/yönetir.
+**Style Keeper**, beğendiğin ürünlerin ekran görüntülerini mağaza, ürün adı, kategori ve fiyat bilgisiyle saklayabildiğin bir web uygulamasıdır. Ürünleri arayabilir, favorilere ekleyebilir ve toplam tutarlarını görebilirsin. Her kullanıcı kendi hesabıyla giriş yapar.
 
 ### ✨ Özellikler
 
 - 🔐 **Kullanıcı Kimlik Doğrulama** — Supabase Auth ile kayıt olma / giriş yapma
 - 🛡️ **Korumalı Rotalar** — Oturum açmamış kullanıcılar giriş sayfasına yönlendirilir
-- 👕 **Ürün Ekleme** — Mağaza adı, ürün adı, kategori, fiyat ve fotoğraf ile yeni kıyafet ekleme
+- 👕 **Ürün Ekleme** — Mağaza adı, ürün adı, kategori, fiyat ve ekran görüntüsü ile ürün kaydetme
 - 🖼️ **Görsel Yükleme** — Supabase Storage üzerinden kullanıcıya özel klasörde resim saklama
 - 🔍 **Arama & Filtreleme** — Ürün adı, mağaza adı veya kategoriye göre canlı arama
 - 💰 **Toplam Tutar Hesaplama** — Filtrelenen ürünlerin toplam fiyatını gösterme
 - ❤️ **Favoriler** — Ürünleri favorilere ekleme, favoriler sayfasında listeleme ve arama
-- 🗑️ **Silme / Düzenleme** — Onay diyaloğu ile güvenli silme işlemleri
+- 🗑️ **Silme** — Onay diyaloğu ile güvenli silme
 - 🎬 **Animasyonlar** — GSAP ile akıcı sidebar ve form animasyonları
 - 📱 **Responsive Tasarım** — Tailwind CSS ile mobil-öncelikli arayüz
 
@@ -42,7 +42,7 @@ Built with React · TypeScript · Supabase · Tailwind CSS
 | Frontend | React + TypeScript |
 | Styling | Tailwind CSS |
 | Backend / DB / Auth / Storage | [Supabase](https://supabase.com) |
-| Form Yönetimi | React Hook Form + Zod |
+| Form Yönetimi | React Hook Form |
 | Routing | React Router DOM |
 | Animasyon | GSAP (`@gsap/react`) |
 | Bildirimler | Sonner (toast) |
@@ -85,7 +85,7 @@ src/
 
 1. Depoyu klonlayın:
    ```bash
-   git clone https://github.com/kullanici-adi/style-keeper.git
+   git clone https://github.com/Irem44/style-keeper.git
    cd style-keeper
    ```
 
@@ -128,18 +128,18 @@ Ayrıca resim yüklemeleri için `wardrobe` adında bir **Storage bucket**, kull
 
 ### 📖 About
 
-**Style Keeper** is a web app that lets users store their clothes in a digital wardrobe, mark favorite items, and keep track of spending. Every user signs in with their own account and can only view and manage their own items.
+**Style Keeper** is a web app for saving screenshots of products you like, along with their store name, product name, category and price. You can search them, mark favorites and see their total price. Every user signs in with their own account.
 
 ### ✨ Features
 
 - 🔐 **Authentication** — Sign up / sign in via Supabase Auth
 - 🛡️ **Protected Routes** — Unauthenticated users are redirected to the sign-in page
-- 👕 **Add Items** — Add new clothing items with shop name, product name, category, price, and photo
+- 👕 **Add Items** — Save a product with shop name, product name, category, price, and screenshot
 - 🖼️ **Image Upload** — Images stored per-user in Supabase Storage
 - 🔍 **Search & Filter** — Live search by product name, shop name, or category
 - 💰 **Total Price Calculation** — Shows the total price of the filtered items
 - ❤️ **Favorites** — Add items to favorites, list and search them on a dedicated page
-- 🗑️ **Delete / Edit** — Safe deletion with a confirmation dialog
+- 🗑️ **Delete** — Safe deletion with a confirmation dialog
 - 🎬 **Animations** — Smooth sidebar and form animations powered by GSAP
 - 📱 **Responsive Design** — Mobile-first UI built with Tailwind CSS
 
@@ -150,7 +150,7 @@ Ayrıca resim yüklemeleri için `wardrobe` adında bir **Storage bucket**, kull
 | Frontend | React + TypeScript |
 | Styling | Tailwind CSS |
 | Backend / DB / Auth / Storage | [Supabase](https://supabase.com) |
-| Form Handling | React Hook Form + Zod |
+| Form Handling | React Hook Form |
 | Routing | React Router DOM |
 | Animation | GSAP (`@gsap/react`) |
 | Notifications | Sonner (toast) |
@@ -160,7 +160,7 @@ Ayrıca resim yüklemeleri için `wardrobe` adında bir **Storage bucket**, kull
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/style-keeper.git
+   git clone https://github.com/Irem44/style-keeper.git
    cd style-keeper
    ```
 
